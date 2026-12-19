@@ -1,0 +1,27 @@
+# --- Segredos ---
+# Credenciais do banco ficam só em variáveis de ambiente, nunca no Git.
+.env
+.env.*
+# Exceção: um modelo sem valores reais pode (e deve) ser versionado.
+!.env.example
+
+# --- Sistema operacional ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- IDEs (configuração pessoal de cada máquina) ---
+.idea/
+*.iml
+.vscode/
+
+# --- Backend (Maven) ---
+# backend/.gitignore já cobre target/; repetido aqui por segurança.
+backend/target/
+
+# --- Frontend (Vite/React, etapa 6) ---
+node_modules/
+frontend/dist/
+
+# --- Logs ---
+*.log
